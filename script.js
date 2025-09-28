@@ -1,0 +1,6 @@
+function openTip(id){alert(id+' bilgisi açılacak.');}
+function toggleBot(){const botWin=document.getElementById('chatBotWin');botWin.style.display=botWin.style.display==='flex'?'none':'flex';}
+function sendBot(){const inp=document.getElementById('botTxt');const msg=inp.value.trim();if(!msg)return;addMsg('Siz',msg);inp.value='';setTimeout(()=>{addMsg('Bot',botReply(msg));},600);}
+function addMsg(from,text){const botMsgs=document.getElementById('chatBotMsgs');const d=document.createElement('div');d.innerHTML='<b>'+from+':</b> '+text;botMsgs.appendChild(d);botMsgs.scrollTop=botMsgs.scrollHeight;}
+function botReply(msg){const low=msg.toLowerCase();if(low.includes('adres'))return 'Adresimiz: Konya Selçuklu Tepekent';if(low.includes('telefon'))return 'Telefon: +90 534 488 37 46';if(low.includes('garanti'))return 'Garanti süremiz 6 ay.';if(low.includes('servis'))return 'Servis süresi genelde 1-3 iş günü.';if(low.includes('fiyat'))return 'Fiyat bilgisi için iletişim kurun.';if(low.includes('saat'))return 'Çalışma saatlerimiz 09:00-19:00';if(low.includes('merhaba'))return 'Merhaba! Size nasıl yardımcı olabilirim?';return 'Daha fazla bilgi için iletişim kısmına bakın.';}
+function submitPayment(e){e.preventDefault();alert('Ödeme işlemi başarıyla simüle edildi ✅');}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teknik Servis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="about.html">Hakkımızda</a>
+      <a href="services.html">Hizmetler</a>
+      <a href="faq.html">SSS</a>
+      <a href="team.html">Ekibimiz</a>
+      <a href="testimonials.html">Yorumlar</a>
+      <a href="pricing.html">Fiyatlar</a>
+      <a href="blog.html">Blog</a>
+      <a href="gallery.html">Galeri</a>
+      <a href="contact.html">İletişim</a>
+      <a href="payment.html">Ödeme</a>
+    </nav>
+  </header>
+
+  <section id="blog" class="section container">
+    <div class="title">Blog & İpuçları</div>
+    <div class="blog-grid">
+      <div class="blog-card"><h3>Batarya İpuçları</h3><p>%20-80 aralığında şarj ömrünü uzatır.</p><button onclick="openTip('batarya')">Oku</button></div>
+<div class="blog-card"><h3>Şarj Cihazı</h3><p>Orijinal adaptör kullanın.</p><button onclick="openTip('sarj')">Oku</button></div>
+<div class="blog-card"><h3>Anakart & Donanım</h3><p>İleri onarım, yonga değişimi.</p><button onclick="openTip('anakart')">Oku</button></div>
+<div class="blog-card"><h3>Yazılım & Veri</h3><p>Yedekleme, veri kurtarma.</p><button onclick="openTip('yazilim')">Oku</button></div>
+<div class="blog-card"><h3>Kamera Sorunları</h3><p>Kamera arızaları ve çözümler.</p><button onclick="openTip('kamera')">Oku</button></div>
+<div class="blog-card"><h3>Ses Problemleri</h3><p>Hoparlör ve mikrofon bakımı.</p><button onclick="openTip('ses')">Oku</button></div>
+<div class="blog-card"><h3>Isınma Sorunu</h3><p>Cihazınızın aşırı ısınmasını önleyin.</p><button onclick="openTip('isinma')">Oku</button></div>
+<div class="blog-card"><h3>Garanti Koşulları</h3><p>Garanti kapsamı hakkında bilgi.</p><button onclick="openTip('garanti')">Oku</button></div>
+<div class="blog-card"><h3>Çalışma Saatleri</h3><p>Servisimizin çalışma saatleri.</p><button onclick="openTip('saat')">Oku</button></div>
+<div class="blog-card"><h3>Veri Güvenliği</h3><p>Verilerinizi korumanın yolları.</p><button onclick="openTip('guvenlik')">Oku</button></div>
+<div class="blog-card"><h3>Hızlı Onarım</h3><p>Acil servis desteği.</p><button onclick="openTip('hizli')">Oku</button></div>
+<div class="blog-card"><h3>Parça Kalitesi</h3><p>Yedek parça seçiminde dikkat.</p><button onclick="openTip('parca')">Oku</button></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Teknik Servis</p>
+    <div class="socials">
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.tiktok.com/@aaaaa3" target="_blank"><i class="fab fa-tiktok"></i></a>
+    </div>
+  </footer>
+
+  <div id="chatBotBtn">💬</div>
+  <div id="chatBotWin">
+    <header>Destek Botu <button onclick="toggleBot()">✖</button></header>
+    <div id="chatBotMsgs"></div>
+    <div id="chatBotInput">
+      <input id="botTxt" placeholder="Mesajınızı yazın...">
+      <button onclick="sendBot()">Gönder</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
